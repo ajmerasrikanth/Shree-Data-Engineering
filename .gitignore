@@ -1,0 +1,27 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS system files
+.DS_Store
+
+# Pipeline logs
+logs/
+
+# Generated datasets
+data/raw/
+
+# Generated analytics exports
+exports/
+
+# Duplicate Tableau workbook
+Book1.twbx
