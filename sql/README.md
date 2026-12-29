@@ -13,7 +13,7 @@ Run from a fresh, empty Shree database, using a PostgreSQL role with permission 
 5. `06_indexes_constraints/constraints_and_indexes.sql`
 6. `05_analytics/create_analytics_views.sql`
 
-The scripts are intended as a starting point for reproducible setup. They have been organized from the export but have **not yet been tested against a fresh database**. Do not run them against the populated `shree` database: they create existing objects and are not migration scripts.
+The scripts were successfully executed against a fresh, empty shree_setup_test database using PostgreSQL 17.12. Schema, table, constraint, index, and analytics-view creation were verified. Data loading and full pipeline execution against this fresh database have not yet been validated. Do not run them against the populated `shree` database: they create existing objects and are not migration scripts.
 
 ## Deliberate exclusions / cautions
 
